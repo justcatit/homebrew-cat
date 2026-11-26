@@ -1,27 +1,27 @@
 class Catcli < Formula
   desc "CAT CLI - data tests from the command line"
   homepage "https://docs.justcat.it/"
-  version "3.2.1"
+  version "3.3.0"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://docs.justcat.it/releases/cat-cli-3.2.1-osx-arm64.tar.gz"
-      sha256 "43e8c8bcebaac268559c870998579bcd254ca1444b6223e276fd9a6290f861ad"
+      url "https://docs.justcat.it/releases/cat-cli-3.3.0-osx-arm64.tar.gz"
+      sha256 "1266fc9a1a75b07f54d9b77a311ea19a7276ef19a8c65c993f0aa8be448d04b5"
     end
     on_intel do
-      url "https://docs.justcat.it/releases/cat-cli-3.2.1-osx-x64.tar.gz"
-      sha256 "dec0dc4143f59f10dc851cca1cfbf6989dad15a76f792a89fd70af8ff5dd3a59"
+      url "https://docs.justcat.it/releases/cat-cli-3.3.0-osx-x64.tar.gz"
+      sha256 "7eb48fae055e3b36d8b3cdf0c00817cf1d67a522361d9d870f86a1b2c31bf4d0"
     end
   end
   on_linux do
     on_arm do
-      url "https://docs.justcat.it/releases/cat-cli-3.2.1-linux-arm64.tar.gz"
-      sha256 "d2e4a4f4fec127bbffa9e0bdc2ef811a52b9ae7f290c457bf0810b691f2ff609"
+      url "https://docs.justcat.it/releases/cat-cli-3.3.0-linux-arm64.tar.gz"
+      sha256 "29e068cc797634300465a5ba43f84fb95c1f56a0527a5fe9a5a036ac24f32043"
     end
     on_intel do
-      url "https://docs.justcat.it/releases/cat-cli-3.2.1-linux-x64.tar.gz"
-      sha256 "121d84db49b5ea3da681fd7c8ee1f4830a0656845cfea2cf69aca7eef432bc70"
+      url "https://docs.justcat.it/releases/cat-cli-3.3.0-linux-x64.tar.gz"
+      sha256 "45a67ce338d170223e63a2dae6678751ca17e00e4be0c759235bf267ee0182e6"
     end
   end
 
